@@ -1,0 +1,6 @@
+{
+  "name": "CutPulse Studio",
+  "description": "AI beat-synced Reel and music video studio for artists featuring reference rhythm transfer, lyric sync, generative B-roll, audio-reactive 3D stage, and live voice direction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
